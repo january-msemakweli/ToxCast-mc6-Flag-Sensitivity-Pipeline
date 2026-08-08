@@ -1,0 +1,5 @@
+policy,label,n_active_curves,pct_of_P0_actives,n_chemicals_with_ge1_active
+P0,All hits,338630,100.0,8378
+P1,Drop any flag,103720,30.629300416383664,6066
+P2,Drop severe flags,174392,51.499276496471076,6937
+P3,Drop design flags,209340,61.819685202138025,7925

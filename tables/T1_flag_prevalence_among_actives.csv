@@ -1,0 +1,15 @@
+mc6_mthd_id,flag,tier,n_active_curves_with_flag,pct_of_actives
+13,Average replicates per conc < 2,design,116754,34.47833919026666
+17,Efficacy < 50%,severe,108427,32.01931311460886
+6,Active only at highest conc above baseline,severe,58178,17.18040339013082
+9,BMD > AC50 (high baseline variability),context,52520,15.509553199657443
+14,Concentrations tested < 4,design,31313,9.246965714791957
+10,Noisy data,severe,12282,3.6269674866373327
+11,Borderline,severe,11354,3.35292206833417
+18,AC50 < lowest concentration tested,severe,7079,2.090482237250096
+5,Model directionality questionable,severe,1746,0.5156070046953902
+15,Gain-loss AC50 outside tested range,severe,1418,0.4187461240882379
+7,Active with one conc (not highest) above baseline,severe,1402,0.41402120308301094
+19,Viability assay with gnls winning model,severe,1286,0.37976552579511563
+20,No median responses above baseline,context,313,0.09243126716475208
+8,Inactive with multiple concs above baseline,context,0,0.0

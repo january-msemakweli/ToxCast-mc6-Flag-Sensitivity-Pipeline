@@ -1,0 +1,28 @@
+{
+  "title": "ToxCast mc6-flag sensitivity pipeline (invitrodb v4.3)",
+  "description": "Analysis pipeline and aggregate outputs quantifying how invitrodb v4.3 chemical hit rates and prioritization ranks change under pre-specified mc6 cautionary-flag exclusion policies. Requires the public EPA ToxCast invitrodb v4.3 winning-model summary with flags (not redistributed).",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "mit",
+  "keywords": [
+    "ToxCast",
+    "invitrodb",
+    "mc6 flags",
+    "hit call",
+    "chemical prioritization",
+    "high-throughput screening"
+  ],
+  "creators": [
+    {
+      "name": "Pipeline contributors"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.23645/epacomptox.6062623.v14",
+      "relation": "requires",
+      "resource_type": "dataset",
+      "scheme": "doi"
+    }
+  ]
+}

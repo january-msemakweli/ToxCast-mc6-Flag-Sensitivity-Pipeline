@@ -1,0 +1,30 @@
+ToxCast mc6-flag sensitivity (invitrodb v4.3)
+Curve rows used: 3,517,902
+Active curves (hitc>=0.9): 338,630
+Chemicals: 9,800
+
+Active curves retained:
+  P0 (All hits): 338,630 (100.0% of P0); chems with >=1 active: 8,378
+  P1 (Drop any flag): 103,720 (30.6% of P0); chems with >=1 active: 6,066
+  P2 (Drop severe flags): 174,392 (51.5% of P0); chems with >=1 active: 6,937
+  P3 (Drop design flags): 209,340 (61.8% of P0); chems with >=1 active: 7,925
+
+Ranking stability (hit-rate ranks):
+  P0_vs_P1: Spearman=0.853; Jaccard top50/100/500=0.370/0.333/0.577
+  P0_vs_P2: Spearman=0.913; Jaccard top50/100/500=0.205/0.342/0.704
+  P0_vs_P3: Spearman=0.928; Jaccard top50/100/500=0.923/0.786/0.650
+
+Top-100 churn:
+  P0_vs_P1: retained=50, left=50, entered=50
+  P0_vs_P2: retained=51, left=49, entered=49
+  P0_vs_P3: retained=88, left=12, entered=12
+
+Top flags among actives:
+  id=13 [design] Average replicates per conc < 2: 116,754 (34.5%)
+  id=17 [severe] Efficacy < 50%: 108,427 (32.0%)
+  id=6 [severe] Active only at highest conc above baseline: 58,178 (17.2%)
+  id=9 [context] BMD > AC50 (high baseline variability): 52,520 (15.5%)
+  id=14 [design] Concentrations tested < 4: 31,313 (9.2%)
+  id=10 [severe] Noisy data: 12,282 (3.6%)
+  id=11 [severe] Borderline: 11,354 (3.4%)
+  id=18 [severe] AC50 < lowest concentration tested: 7,079 (2.1%)
