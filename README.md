@@ -4,6 +4,8 @@ Pipeline to quantify how ToxCast / invitrodb v4.3 chemical hit rates and
 prioritization ranks change when mc6 cautionary flags are handled under
 pre-specified exclusion policies.
 
+Archive: https://doi.org/10.5281/zenodo.21846104
+
 Data source (not redistributed here):
 
 - US EPA (2025). ToxCast invitrodb version 4.3.
